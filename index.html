@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f7ed">
+    <meta name="description" content="Run, jump, and duck your way through the desert in this tiny endless runner.">
+    <title>Dino Run — Little desert, big adventure</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="game.js" defer></script>
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="topbar">
+        <a class="wordmark" href="./" aria-label="Dino Run home"><span class="brand-mark">d</span> dino<span class="wordmark-light">run</span></a>
+        <span class="top-note"><span class="live-dot"></span> YOUR TINY DESERT ADVENTURE</span>
+        <a class="github-link" href="https://github.com/arponganapati7-byte/dino-run-game" target="_blank" rel="noreferrer" aria-label="View source on GitHub">SOURCE <span aria-hidden="true">↗</span></a>
+      </header>
+
+      <section class="game-intro" aria-labelledby="page-title">
+        <p class="eyebrow">A LITTLE GAME FOR YOUR BREAK</p>
+        <h1 id="page-title">Ready, set, <span>run.</span></h1>
+        <p class="intro-copy">The desert is calling. Help Dippy dodge the tumbleweeds and see how far you can go.</p>
+      </section>
+
+      <section class="game-card" aria-label="Dino Run game">
+        <div class="game-toolbar">
+          <div class="world-label"><span class="sun-icon" aria-hidden="true">☀</span> <span>THE SUNNY SIDE</span></div>
+          <div class="scoreboard" aria-label="Scoreboard">
+            <div class="score-item"><span class="score-label">SCORE</span><strong id="score">00000</strong></div>
+            <span class="score-divider" aria-hidden="true"></span>
+            <div class="score-item"><span class="score-label">BEST</span><strong id="best-score">00000</strong></div>
+          </div>
+        </div>
+
+        <div class="stage-wrap" id="stage-wrap">
+          <canvas id="game" width="900" height="300" aria-label="Dippy running through the desert. Press Space or the up arrow to jump, and the down arrow to duck." role="img"></canvas>
+          <div class="game-overlay" id="overlay">
+            <div class="overlay-content">
+              <div class="dino-badge" aria-hidden="true">d</div>
+              <p class="overlay-kicker" id="overlay-kicker">A BRAND NEW ADVENTURE</p>
+              <h2 id="overlay-title">Let’s go, Dippy!</h2>
+              <p id="overlay-copy">Jump over the tumbleweeds and keep those little legs moving.</p>
+              <button class="play-button" id="play-button" type="button">Start running <span aria-hidden="true">→</span></button>
+            </div>
+          </div>
+          <div class="toast" id="toast" role="status" aria-live="polite"></div>
+        </div>
+
+        <div class="game-footer">
+          <span class="status-line"><span class="status-dot" id="status-dot"></span><span id="status-text">READY WHEN YOU ARE</span></span>
+          <span class="distance-note">A LITTLE FURTHER EVERY TIME <span aria-hidden="true">✳</span></span>
+        </div>
+      </section>
+
+      <section class="how-to" aria-label="How to play">
+        <div class="how-title"><span class="sparkle" aria-hidden="true">✳</span><div><h2>Easy peasy.</h2><p>Three ways to keep Dippy on their toes.</p></div></div>
+        <div class="controls">
+          <div class="control-item"><span class="keycap">SPACE</span><span class="keycap keycap-arrow">↑</span><div><strong>Jump</strong><small>Hop over trouble</small></div></div>
+          <div class="control-item"><span class="keycap keycap-arrow">↓</span><div><strong>Duck</strong><small>Scoot under birds</small></div></div>
+          <div class="control-item touch-control"><span class="tap-icon" aria-hidden="true">↗</span><div><strong>Tap</strong><small>Jump on your phone</small></div></div>
+        </div>
+      </section>
+
+      <footer class="page-footer"><span>MADE FOR SUNNY-DAY DAYDREAMING</span><span>NO WI-FI? NO PROBLEM. <span aria-hidden="true">♥</span></span></footer>
+    </main>
+  </body>
+</html>
