@@ -1,5 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Nunito:wght@600;700;800;900&display=swap');
-
 :root {
   color-scheme: light;
   --ink: #263c32;
@@ -8,8 +6,8 @@
   --green-dark: #315d42;
   --cream: #f6f7ed;
   --line: #e8ebdf;
-  --mono: 'DM Mono', monospace;
-  --sans: 'Nunito', sans-serif;
+  --mono: 'Courier New', monospace;
+  --sans: 'Trebuchet MS', sans-serif;
 }
 
 * { box-sizing: border-box; }
